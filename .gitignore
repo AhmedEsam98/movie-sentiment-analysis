@@ -1,0 +1,17 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual Environment (from your notebook metadata)
+envo/
+venv/
+.env
+
+# Python cache
+__pycache__/
+
+# Optional: Ignore the data folder if you don't own the rights 
+# or if the files are too large (>100MB)
+# data/
+
+# Optional: Ignore generated results so you only push code
+result/
